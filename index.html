@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container" id="startScreen">
+
+      <h1>Interactive Quiz App</h1>
+
+<p>
+    Test your JavaScript knowledge with 20 multiple-choice questions.
+</p>
+
+<div class="instructions">
+
+    <h3> Quiz Instructions</h3>
+
+    <ul>
+
+        <li>Total Questions : <strong>20</strong></li>
+
+        <li>Each Question Carries <strong>1 Mark</strong></li>
+
+        <li>Total Marks : <strong>20</strong></li>
+
+        <li>Time Limit : <strong>30 Seconds per Question</strong></li>
+
+        <li>Select only <strong>one answer</strong> for each question.</li>
+
+        <li>If time runs out, the quiz will automatically move to the next question.</li>
+
+        <li>You can use <strong>Previous</strong> and <strong>Next</strong> buttons to navigate.</li>
+
+        <li>Your final score will be displayed after the quiz.</li>
+
+    </ul>
+
+    <p class="best">
+        ⭐ Best of Luck! Give Your Best. ⭐
+    </p>
+
+</div>
+
+<button id="startBtn">Start Quiz</button>
+
+    </div>
+
+    <div class="quiz-container hidden" id="quizScreen">
+
+        <div class="top">
+
+            <h2>
+                Question
+                <span id="questionNumber">1</span>/20
+            </h2>
+
+            <div class="timer">
+                
+                <span id="time">30</span>s
+            </div>
+
+        </div>
+
+        <div class="question-card">
+
+            <h2 id="question">
+                Question Here
+            </h2>
+
+            <div id="options">
+
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="prevBtn">Previous</button>
+
+            <button id="nextBtn">Next</button>
+
+        </div>
+
+    </div>
+
+    <div class="result hidden" id="resultScreen">
+
+        <h1>Quiz Completed 🎉</h1>
+
+        <h2 id="scoreText"></h2>
+
+        <p id="correctText"></p>
+
+        <p id="wrongText"></p>
+
+        <button id="reviewBtn">
+            Review Answers
+        </button>
+
+        <button id="restartBtn">
+            Restart Quiz
+        </button>
+
+    </div>
+
+    <div class="review hidden" id="reviewScreen">
+
+        <h1>Review Answers</h1>
+
+        <div id="reviewContainer">
+
+        </div>
+
+        <button id="backResult">
+            Back
+        </button>
+
+    </div>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
